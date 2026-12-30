@@ -6,8 +6,8 @@
       name="viewport"
       content="width=device-width, initial-scale=1, viewport-fit=cover"
     />
-    <title>𓋹 𓂀 ♥️</title>
-    <meta property="og:title" content="𓋹 𓂀 ♥️" />
+    <title>For my fav banootaaa 🐎</title>
+    <meta property="og:title" content="For my fav banootaaa 🐎" />
     <meta
       property="og:description"
       content="A little place I made just for you. A look back at your 2026 🐎"
@@ -621,7 +621,77 @@
           .screen { background: linear-gradient(#ffffff55, #ffffff22), url(images/studio.jpg) center/cover; }
       .hint { padding: 4px 14px; border-radius: 20px; background: #fffc; }
           #phone { zoom: 0.8; }
+      #surprise { position: fixed; inset: 0; z-index: 60; display: grid; place-items: center; background: #33241a40; -webkit-backdrop-filter: blur(10px); backdrop-filter: blur(10px); }
+      #surprise[hidden], #timeline[hidden] { display: none; }
+      #box { width: 170px; height: 170px; border: 5px solid #c9a043; border-radius: 22px; background: linear-gradient(90deg, #0000 42%, #6f8d45 42% 58%, #0000 58%), linear-gradient(#0000 42%, #6f8d45 42% 58%, #0000 58%), #ee97a6; box-shadow: 0 18px 36px #33241a88; font-size: 3rem; cursor: pointer; animation: buzz 1.3s infinite; }
+      #timeline { max-width: 430px; margin: auto; padding: 0 22px 60px; }
+      #timeline ol { list-style: none; margin: 24px 0; padding: 0 0 0 26px; border-left: 4px solid #c9a043; text-align: left; }
+      #timeline li { position: relative; margin-bottom: 18px; padding: 12px 16px; border: 2px solid #c9a043; border-radius: 16px; background: #fdf4ee; }
+      #timeline li::before { content: ""; position: absolute; left: -37px; top: 18px; width: 14px; height: 14px; border: 2px solid #c9a043; border-radius: 50%; background: #b8405c; }
+      #timeline li b { display: block; color: #b8405c; }
+      #tlBack { padding: 10px 24px; border: 2px solid #c9a043; border-radius: 30px; background: #4f6b32; color: #fff; font: 700 1rem Nunito, sans-serif; cursor: pointer; }
+      #timeline { padding-right: 76px; }
+      #timeline li img { display: block; width: 100%; aspect-ratio: 4/5; object-fit: cover; margin-bottom: 8px; border: 1px solid #c9a043; border-radius: 80px 80px 8px 8px; background: #fff; }
+      #again { display: block; margin: 0 0 28px; padding: 28px 16px; border: 3px solid #c9a043; border-radius: 20px; background: #b8405c; color: #fff; font: italic 700 1.7rem "Playfair Display", serif; text-decoration: none; animation: glow 1.4s ease-in-out infinite alternate; }
+      #again small { display: block; margin-top: 8px; font: 700 .9rem Nunito, sans-serif; }
+      @keyframes glow { from { box-shadow: 0 0 8px 2px #ee97a6; } to { box-shadow: 0 0 28px 12px #ff7fa0, 0 0 48px 18px #e8c47a; } }
+      /* rope swinging timeline */
+      #timeline { zoom: 0.8; overflow-x: clip; }
+      #timeline ol { position: relative; padding: 30px 12px 0; border: 0; text-align: center; }
+      #timeline ol::before { content: ""; position: absolute; top: 0; bottom: -46px; left: calc(50% - 5px); width: 10px; border-radius: 6px; background: repeating-linear-gradient(45deg, #8a6334 0 4px, #d3a96a 4px 8px); box-shadow: 0 2px 5px #33241a55; }
+      #timeline li { margin-bottom: 46px; transform-origin: 50% -26px; animation: swing 3s ease-in-out infinite alternate; }
+      #timeline li:nth-child(even) { animation-direction: alternate-reverse; }
+      #timeline li::before { left: calc(50% - 12px); top: -26px; width: 20px; height: 20px; border: 4px solid #8a6334; background: #d3a96a; }
+      #timeline li::after { content: ""; position: absolute; left: calc(50% - 3px); top: -10px; width: 6px; height: 10px; background: #8a6334; }
+      #again { position: relative; transform-origin: 50% -46px; animation: glow 1.4s ease-in-out infinite alternate, swing 3s ease-in-out infinite alternate; }
+      @keyframes swing { from { transform: rotate(-4deg); } to { transform: rotate(4deg); } }
+      @media (prefers-reduced-motion: reduce) { #timeline li, #again { animation: none; } }
+      body:has(#home:not([hidden])) #dock { display: none; }
+      /* closed stable door over the recap */
+      #stable { position: absolute; inset: 0; z-index: 3; display: flex; width: 100%; padding: 0; border: 0; background: none; cursor: pointer; perspective: 900px; }
+      #stable i { flex: 1; position: relative; border: 4px solid #3f2210; background: linear-gradient(32deg, #0000 48%, #e8c47a 48.5% 51.5%, #0000 52%), repeating-linear-gradient(90deg, #8a5a2e 0 30px, #5e3a1a 30px 33px); transform-origin: left; transition: transform 1s ease-in; }
+      #stable i + i { transform-origin: right; background: linear-gradient(-32deg, #0000 48%, #e8c47a 48.5% 51.5%, #0000 52%), repeating-linear-gradient(90deg, #8a5a2e 0 30px, #5e3a1a 30px 33px); }
+      #stable span { position: absolute; left: 50%; bottom: 16%; translate: -50% 0; white-space: nowrap; padding: 10px 20px; border: 3px solid #c9a043; border-radius: 30px; background: #fdf6ea; color: #33241a; font: 700 1rem Nunito, sans-serif; transition: opacity .3s; }
+      #stable.open { pointer-events: none; visibility: hidden; transition: visibility 0s 1s; }
+      #stable.open i { transform: rotateY(-105deg); }
+      #stable.open i + i { transform: rotateY(105deg); }
+      #stable.open span { opacity: 0; }
+      #timeline li img, #timeline li video, #timeline .mystery { display: block; width: 100%; aspect-ratio: 4/5; object-fit: contain; margin-bottom: 8px; border: 1px solid #c9a043; border-radius: 80px 80px 8px 8px; background: #f3e6da; }
+      #timeline .mystery { display: grid; place-items: center; color: #b8405c; font: italic 700 8rem "Playfair Display", serif; }
+      #timeline li:has(video) { animation: none; }
+      /* night-out scrapbook: teal doors, warm lights, coffee cups */
+      body:has(#timeline:not([hidden])) { background: radial-gradient(circle at 50% 0, #1f6f73, #0f3b46 45%, #0a1d2b) fixed; }
+      body:has(#timeline:not([hidden])) #bg { display: none; }
+      #timeline::before { content: ""; display: block; height: 46px; margin: 0 -76px 0 -22px; background: radial-gradient(ellipse 7px 10px at 30px 27px, #ffe9a8 60%, #ffc24b88 100%, #0000 101%) 0 0/60px 46px, radial-gradient(ellipse 60px 17px at 30px 0, #0000 90%, #c9a043 93% 100%, #0000 102%) 0 0/60px 46px; filter: drop-shadow(0 0 8px #ffc24b); animation: twinkle 1.8s ease-in-out infinite alternate; }
+      @keyframes twinkle { from { opacity: .65; } to { opacity: 1; } }
+      #timeline h2 { color: #ffe9a8; font: 700 3rem Caveat, cursive; text-shadow: 0 0 14px #ffc24b; }
+      #timeline ol::before { background: repeating-linear-gradient(45deg, #b98a4b 0 4px, #f0cf8e 4px 8px); }
+      #timeline li { --c: #fffaf0; padding: 12px 12px 6px; border: 0; border-radius: 6px; background: var(--c); box-shadow: 0 16px 30px #0008; }
+      #timeline li:nth-child(4n+2) { --c: #cdebe6; }
+      #timeline li:nth-child(4n+3) { --c: #ffe3a3; }
+      #timeline li:nth-child(4n) { --c: #ffd0d8; }
+      #timeline li::before { left: calc(50% - 11px); top: -30px; width: 22px; height: 56px; z-index: 2; border: 0; border-radius: 5px; background: linear-gradient(#0000 45%, #8d949c 45% 56%, #0000 56%), linear-gradient(90deg, #d7a25c 46%, #6e4720 46% 54%, #c08a47 54%); box-shadow: 0 3px 6px #0006; }
+      #timeline li::after { left: auto; right: -12px; top: auto; bottom: -14px; width: auto; height: auto; background: none; content: "💛"; font-size: 2.1rem; rotate: 12deg; }
+      #timeline li:nth-child(1)::after { content: "💬"; }
+      #timeline li:nth-child(2)::after { content: "💌"; }
+      #timeline li:nth-child(4)::after { content: "🚪"; }
+      #timeline li:nth-child(5)::after { content: "✨"; }
+      #timeline li:nth-child(7)::after { content: "☕"; }
+      #timeline li:nth-child(8)::after { content: "😠"; }
+      #timeline li:nth-child(9)::after { content: "💤"; }
+      #timeline li:nth-child(10)::after { content: "🧋"; }
+      #timeline li:nth-child(11)::after { content: "🎄"; }
+      #timeline li:nth-child(12)::after { content: "🔮"; }
+      #timeline li img, #timeline li video, #timeline li .mystery { border: 0; border-radius: 3px; object-fit: cover; background: #10222c; }
+      #timeline li:nth-child(-n+2) img, #timeline li:nth-child(8) img, #timeline li:nth-child(9) img, #timeline li video { object-fit: contain; }
+      #timeline li b { color: #173c44; font: 700 2rem Caveat, cursive; }
+      #timeline li .mystery { color: #ffe9a8; text-shadow: 0 0 18px #ffc24b, 0 0 40px #ffc24b; }
+      #again { border-color: #ffe9a8; border-radius: 40px; font: 700 2.3rem Caveat, cursive; }
+      #tlBack { background: #ffe9a8; color: #173c44; }
+      @media (prefers-reduced-motion: reduce) { #timeline::before { animation: none; } }
+      #timeline li .cap { display: block; padding: 2px 26px 8px; text-align: center; white-space: pre-line; color: #33241a; font: 700 1.25rem/1.5 Nunito, sans-serif; }
     </style>
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Caveat:wght@700&display=swap">
   </head>
   <body>
     <div id="bg"></div>
@@ -631,6 +701,7 @@
       <header id="recap">
         <h1 aria-label="LOUKA 2026"><svg viewBox="0 0 360 236" aria-hidden="true"><path d="M145 62Q128 79 116 96Q118 66 127 56Z" fill="#c9a043" stroke="#fdf6ea" stroke-width="1.2"/><path d="M131 62Q114 78 102 91Q104 66 113 56Z" fill="#c9a043" stroke="#fdf6ea" stroke-width="1.2"/><path d="M118 62Q101 77 89 87Q91 66 100 56Z" fill="#c9a043" stroke="#fdf6ea" stroke-width="1.2"/><path d="M104 62Q87 77 75 82Q77 66 86 56Z" fill="#c9a043" stroke="#fdf6ea" stroke-width="1.2"/><path d="M91 62Q74 76 62 78Q64 66 73 56Z" fill="#c9a043" stroke="#fdf6ea" stroke-width="1.2"/><path d="M77 62Q60 75 48 73Q50 66 59 56Z" fill="#c9a043" stroke="#fdf6ea" stroke-width="1.2"/><path d="M64 62Q47 74 35 68Q37 66 46 56Z" fill="#c9a043" stroke="#fdf6ea" stroke-width="1.2"/><path d="M50 62Q33 73 21 64Q23 66 32 56Z" fill="#c9a043" stroke="#fdf6ea" stroke-width="1.2"/><path d="M37 62Q20 73 8 59Q10 66 19 56Z" fill="#c9a043" stroke="#fdf6ea" stroke-width="1.2"/><path d="M145 66Q128 83 116 100Q118 70 127 60Z" fill="#5f7d3a" stroke="#fdf6ea" stroke-width="1.2"/><path d="M134 66Q117 82 105 95Q107 70 116 60Z" fill="#5f7d3a" stroke="#fdf6ea" stroke-width="1.2"/><path d="M122 66Q105 81 93 91Q95 70 104 60Z" fill="#5f7d3a" stroke="#fdf6ea" stroke-width="1.2"/><path d="M111 66Q94 81 82 86Q84 70 93 60Z" fill="#5f7d3a" stroke="#fdf6ea" stroke-width="1.2"/><path d="M100 66Q83 80 71 82Q73 70 82 60Z" fill="#5f7d3a" stroke="#fdf6ea" stroke-width="1.2"/><path d="M89 66Q72 79 60 77Q62 70 71 60Z" fill="#5f7d3a" stroke="#fdf6ea" stroke-width="1.2"/><path d="M77 66Q60 78 48 72Q50 70 59 60Z" fill="#5f7d3a" stroke="#fdf6ea" stroke-width="1.2"/><path d="M66 66Q49 77 37 68Q39 70 48 60Z" fill="#5f7d3a" stroke="#fdf6ea" stroke-width="1.2"/><path d="M145 70Q128 87 116 104Q118 74 127 64Z" fill="#b8405c" stroke="#fdf6ea" stroke-width="1.2"/><path d="M135 70Q118 86 106 99Q108 74 117 64Z" fill="#b8405c" stroke="#fdf6ea" stroke-width="1.2"/><path d="M125 70Q108 85 96 95Q98 74 107 64Z" fill="#b8405c" stroke="#fdf6ea" stroke-width="1.2"/><path d="M116 70Q99 85 87 90Q89 74 98 64Z" fill="#b8405c" stroke="#fdf6ea" stroke-width="1.2"/><path d="M106 70Q89 84 77 86Q79 74 88 64Z" fill="#b8405c" stroke="#fdf6ea" stroke-width="1.2"/><path d="M96 70Q79 83 67 81Q69 74 78 64Z" fill="#b8405c" stroke="#fdf6ea" stroke-width="1.2"/><path d="M140 66Q80 40 6 40Q70 62 140 82Z" fill="#c9a043" stroke="#fdf6ea" stroke-width="1.5"/><g transform="matrix(-1 0 0 1 360 0)"><path d="M145 62Q128 79 116 96Q118 66 127 56Z" fill="#c9a043" stroke="#fdf6ea" stroke-width="1.2"/><path d="M131 62Q114 78 102 91Q104 66 113 56Z" fill="#c9a043" stroke="#fdf6ea" stroke-width="1.2"/><path d="M118 62Q101 77 89 87Q91 66 100 56Z" fill="#c9a043" stroke="#fdf6ea" stroke-width="1.2"/><path d="M104 62Q87 77 75 82Q77 66 86 56Z" fill="#c9a043" stroke="#fdf6ea" stroke-width="1.2"/><path d="M91 62Q74 76 62 78Q64 66 73 56Z" fill="#c9a043" stroke="#fdf6ea" stroke-width="1.2"/><path d="M77 62Q60 75 48 73Q50 66 59 56Z" fill="#c9a043" stroke="#fdf6ea" stroke-width="1.2"/><path d="M64 62Q47 74 35 68Q37 66 46 56Z" fill="#c9a043" stroke="#fdf6ea" stroke-width="1.2"/><path d="M50 62Q33 73 21 64Q23 66 32 56Z" fill="#c9a043" stroke="#fdf6ea" stroke-width="1.2"/><path d="M37 62Q20 73 8 59Q10 66 19 56Z" fill="#c9a043" stroke="#fdf6ea" stroke-width="1.2"/><path d="M145 66Q128 83 116 100Q118 70 127 60Z" fill="#5f7d3a" stroke="#fdf6ea" stroke-width="1.2"/><path d="M134 66Q117 82 105 95Q107 70 116 60Z" fill="#5f7d3a" stroke="#fdf6ea" stroke-width="1.2"/><path d="M122 66Q105 81 93 91Q95 70 104 60Z" fill="#5f7d3a" stroke="#fdf6ea" stroke-width="1.2"/><path d="M111 66Q94 81 82 86Q84 70 93 60Z" fill="#5f7d3a" stroke="#fdf6ea" stroke-width="1.2"/><path d="M100 66Q83 80 71 82Q73 70 82 60Z" fill="#5f7d3a" stroke="#fdf6ea" stroke-width="1.2"/><path d="M89 66Q72 79 60 77Q62 70 71 60Z" fill="#5f7d3a" stroke="#fdf6ea" stroke-width="1.2"/><path d="M77 66Q60 78 48 72Q50 70 59 60Z" fill="#5f7d3a" stroke="#fdf6ea" stroke-width="1.2"/><path d="M66 66Q49 77 37 68Q39 70 48 60Z" fill="#5f7d3a" stroke="#fdf6ea" stroke-width="1.2"/><path d="M145 70Q128 87 116 104Q118 74 127 64Z" fill="#b8405c" stroke="#fdf6ea" stroke-width="1.2"/><path d="M135 70Q118 86 106 99Q108 74 117 64Z" fill="#b8405c" stroke="#fdf6ea" stroke-width="1.2"/><path d="M125 70Q108 85 96 95Q98 74 107 64Z" fill="#b8405c" stroke="#fdf6ea" stroke-width="1.2"/><path d="M116 70Q99 85 87 90Q89 74 98 64Z" fill="#b8405c" stroke="#fdf6ea" stroke-width="1.2"/><path d="M106 70Q89 84 77 86Q79 74 88 64Z" fill="#b8405c" stroke="#fdf6ea" stroke-width="1.2"/><path d="M96 70Q79 83 67 81Q69 74 78 64Z" fill="#b8405c" stroke="#fdf6ea" stroke-width="1.2"/><path d="M140 66Q80 40 6 40Q70 62 140 82Z" fill="#c9a043" stroke="#fdf6ea" stroke-width="1.5"/></g><circle cx="180" cy="80" r="46" fill="#fdf6ea" stroke="#ee97a6" stroke-width="6"/><path d="M148 122C124 94 128 34 180 30C232 34 236 94 212 122" fill="none" stroke="#c9a043" stroke-width="15" stroke-linecap="round"/><circle cx="142" cy="108" r="2" fill="#5a3a10"/><circle cx="136" cy="82" r="2" fill="#5a3a10"/><circle cx="142" cy="56" r="2" fill="#5a3a10"/><circle cx="158" cy="39" r="2" fill="#5a3a10"/><circle cx="202" cy="39" r="2" fill="#5a3a10"/><circle cx="218" cy="56" r="2" fill="#5a3a10"/><circle cx="224" cy="82" r="2" fill="#5a3a10"/><circle cx="218" cy="108" r="2" fill="#5a3a10"/><g transform="translate(150 50) scale(1.05)"><path d="M20 54Q22 40 30 33Q18 38 10 34Q6 30 10 25L26 12L30 2L36 10Q50 18 48 54Z" fill="#8a5a2e"/><path d="M27 11Q40 4 48 16Q55 30 54 54H38Q44 30 36 18Z" fill="#c9a043"/><path d="M40 12L50 17M43 22L52 28M43 32L54 39M41 43L54 49" stroke="#5f7d3a" stroke-width="3.5"/><path d="M27 12L39 14" stroke="#b8405c" stroke-width="4"/><circle cx="27" cy="19" r="2.2" fill="#24160c"/><path d="M29 19h6M12 29h.1" stroke="#24160c" stroke-width="2" stroke-linecap="round"/></g><g transform="translate(180 8) scale(1.15)"><path d="M0 4C9-3 17 5 0 20C-17 5-9-3 0 4Z" fill="#b8405c"/><path d="M-7 2L0 5L7 2L2 0L0-5L-2 0Z" fill="#5f7d3a"/><g fill="#ffe3a8"><circle cx="-4" cy="8" r="1.1"/><circle cx="4" cy="8" r="1.1"/><circle cy="13" r="1.1"/></g></g><rect x="44" y="132" width="262" height="66" rx="33" fill="#fdf6ea" stroke="#c9a043" stroke-width="6"/><rect x="53" y="141" width="244" height="48" rx="24" fill="none" stroke="#5f7d3a" stroke-width="2"/><rect x="309" y="132" width="8" height="66" rx="4" fill="#c9a043"/><text x="180" y="178" text-anchor="middle" font-family="Playfair Display, serif" font-style="italic" font-weight="700" font-size="40" letter-spacing="8" fill="#b8405c">LOUKA</text><g transform="translate(73 156)"><path d="M0 4C9-3 17 5 0 20C-17 5-9-3 0 4Z" fill="#b8405c"/><path d="M-7 2L0 5L7 2L2 0L0-5L-2 0Z" fill="#5f7d3a"/><g fill="#ffe3a8"><circle cx="-4" cy="8" r="1.1"/><circle cx="4" cy="8" r="1.1"/><circle cy="13" r="1.1"/></g></g><g transform="translate(277 156)"><path d="M0 4C9-3 17 5 0 20C-17 5-9-3 0 4Z" fill="#b8405c"/><path d="M-7 2L0 5L7 2L2 0L0-5L-2 0Z" fill="#5f7d3a"/><g fill="#ffe3a8"><circle cx="-4" cy="8" r="1.1"/><circle cx="4" cy="8" r="1.1"/><circle cy="13" r="1.1"/></g></g><path d="M118 206H242L230 220L242 234H118L130 220Z" fill="#5f7d3a" stroke="#c9a043" stroke-width="2"/><text x="180" y="227" text-anchor="middle" font-family="Playfair Display, serif" font-weight="700" font-size="19" letter-spacing="5" fill="#fdf6ea">2026</text></svg></h1>
         <div id="reel" role="region" aria-label="2026 recap">
+          <button type="button" id="stable" aria-label="Open the stable door"><i></i><i></i><span>🐎 Tap to open</span></button>
           <div id="bars" aria-hidden="true"></div>
           <div id="stage"></div>
           <p id="cap" dir="auto"></p>
@@ -658,7 +729,7 @@
       <h2>Open your gift</h2>
       <button type="button" id="gift" aria-expanded="false" aria-label="Open your gift"><svg viewBox="0 0 220 200" aria-hidden="true"><rect x="30" y="88" width="160" height="104" rx="8" fill="#ee97a6" stroke="#c9a043" stroke-width="3"/><rect x="96" y="88" width="28" height="104" fill="#5f7d3a" stroke="#c9a043" stroke-width="2"/><g class="lid"><rect x="20" y="62" width="180" height="32" rx="7" fill="#b8405c" stroke="#c9a043" stroke-width="3"/><rect x="96" y="62" width="28" height="32" fill="#5f7d3a" stroke="#c9a043" stroke-width="2"/><path d="M110 62C70 8 40 56 110 62C180 56 150 8 110 62Z" fill="#5f7d3a" stroke="#c9a043" stroke-width="3"/><circle cx="110" cy="60" r="10" fill="#c9a043"/></g></svg><span>Happy New Year 🎁</span></button>
       <div id="giftOpen" hidden>
-        <div class="giftcard"><p>Happy New Year 2027</p><div class="voice"><button type="button" class="vplay" aria-label="Play the voice">▶</button><div class="wave" aria-hidden="true"><i style="height:30%"></i><i style="height:55%"></i><i style="height:80%"></i><i style="height:45%"></i><i style="height:95%"></i><i style="height:60%"></i><i style="height:35%"></i><i style="height:70%"></i><i style="height:90%"></i><i style="height:50%"></i><i style="height:75%"></i><i style="height:40%"></i><i style="height:85%"></i><i style="height:65%"></i><i style="height:30%"></i><i style="height:55%"></i><i style="height:30%"></i><i style="height:55%"></i><i style="height:80%"></i><i style="height:45%"></i><i style="height:95%"></i><i style="height:60%"></i><i style="height:35%"></i><i style="height:70%"></i><i style="height:90%"></i><i style="height:50%"></i><i style="height:75%"></i><i style="height:40%"></i><i style="height:85%"></i><i style="height:65%"></i><i style="height:30%"></i><i style="height:55%"></i></div><span class="vtime">0:00</span><audio src="images/gift.mp3" preload="metadata"></audio></div></div>
+        <div class="giftcard"><p>Happy New Year 2027</p><div class="voice"><button type="button" class="vplay" aria-label="Play the voice">▶</button><div class="wave" aria-hidden="true"><i style="height:30%"></i><i style="height:55%"></i><i style="height:80%"></i><i style="height:45%"></i><i style="height:95%"></i><i style="height:60%"></i><i style="height:35%"></i><i style="height:70%"></i><i style="height:90%"></i><i style="height:50%"></i><i style="height:75%"></i><i style="height:40%"></i><i style="height:85%"></i><i style="height:65%"></i><i style="height:30%"></i><i style="height:55%"></i><i style="height:30%"></i><i style="height:55%"></i><i style="height:80%"></i><i style="height:45%"></i><i style="height:95%"></i><i style="height:60%"></i><i style="height:35%"></i><i style="height:70%"></i><i style="height:90%"></i><i style="height:50%"></i><i style="height:75%"></i><i style="height:40%"></i><i style="height:85%"></i><i style="height:65%"></i><i style="height:30%"></i><i style="height:55%"></i></div><span class="vtime">0:00</span><audio id="giftVoice" src="things/voice.mp3" preload="metadata"></audio></div></div>
         <p class="sign">YOUR FAVOURITE STRAWBERRY MATCHA</p>
       </div>
       <!-- earlier letter, not shown:
@@ -670,6 +741,8 @@
     </main>
     <div id="dock"><button type="button" id="fabMatcha" aria-label="Strawberry matcha"><svg viewBox="0 0 40 56" aria-hidden="true"><path d="M25 18L32 1" stroke="#b8405c" stroke-width="3" stroke-linecap="round"/><path d="M6 14H34L30 54H10Z" fill="#fff8ee"/><path d="M6.5 18H33.5L32 30Q24 35 18 30T8 31Z" fill="#8cab55"/><path d="M9 43Q17 38 22 43T31 42L30 54H10Z" fill="#b8405c" opacity=".85"/><path d="M6 14H34L30 54H10Z" fill="none" stroke="#c9a043" stroke-width="2"/><g transform="translate(9 8) scale(.6)"><path d="M0 4C9-3 17 5 0 20C-17 5-9-3 0 4Z" fill="#b8405c"/><path d="M-7 2L0 5L7 2L2 0L0-5L-2 0Z" fill="#5f7d3a"/></g></svg></button><button type="button" id="fabLily" aria-label="Lily bouquet"><svg viewBox="0 0 160 190" aria-hidden="true"><path d="M45 65L84 150M80 45L80 150M118 68L76 150" stroke="#5f7d3a" stroke-width="4" fill="none"/><path d="M42 100Q10 80 8 55Q36 66 56 100ZM118 100Q150 80 152 55Q124 66 104 100Z" fill="#5f7d3a"/><g transform="translate(45 65) rotate(-20) scale(0.95)"><path transform="rotate(0)" d="M0 0C-12-11-12-27 0-42C12-27 12-11 0 0Z" fill="#ee8fab" stroke="#c94d72"/><path transform="rotate(60)" d="M0 0C-12-11-12-27 0-42C12-27 12-11 0 0Z" fill="#f6b4c8" stroke="#c94d72"/><path transform="rotate(120)" d="M0 0C-12-11-12-27 0-42C12-27 12-11 0 0Z" fill="#ee8fab" stroke="#c94d72"/><path transform="rotate(180)" d="M0 0C-12-11-12-27 0-42C12-27 12-11 0 0Z" fill="#f6b4c8" stroke="#c94d72"/><path transform="rotate(240)" d="M0 0C-12-11-12-27 0-42C12-27 12-11 0 0Z" fill="#ee8fab" stroke="#c94d72"/><path transform="rotate(300)" d="M0 0C-12-11-12-27 0-42C12-27 12-11 0 0Z" fill="#f6b4c8" stroke="#c94d72"/><path transform="rotate(30)" d="M0 0V-20" stroke="#5f7d3a"/><circle transform="rotate(30)" cy="-21" r="2.6" fill="#b9771f"/><path transform="rotate(150)" d="M0 0V-20" stroke="#5f7d3a"/><circle transform="rotate(150)" cy="-21" r="2.6" fill="#b9771f"/><path transform="rotate(270)" d="M0 0V-20" stroke="#5f7d3a"/><circle transform="rotate(270)" cy="-21" r="2.6" fill="#b9771f"/><circle r="4" fill="#c9d77a"/></g><g transform="translate(116 66) rotate(20) scale(0.95)"><path transform="rotate(0)" d="M0 0C-12-11-12-27 0-42C12-27 12-11 0 0Z" fill="#ee8fab" stroke="#c94d72"/><path transform="rotate(60)" d="M0 0C-12-11-12-27 0-42C12-27 12-11 0 0Z" fill="#f6b4c8" stroke="#c94d72"/><path transform="rotate(120)" d="M0 0C-12-11-12-27 0-42C12-27 12-11 0 0Z" fill="#ee8fab" stroke="#c94d72"/><path transform="rotate(180)" d="M0 0C-12-11-12-27 0-42C12-27 12-11 0 0Z" fill="#f6b4c8" stroke="#c94d72"/><path transform="rotate(240)" d="M0 0C-12-11-12-27 0-42C12-27 12-11 0 0Z" fill="#ee8fab" stroke="#c94d72"/><path transform="rotate(300)" d="M0 0C-12-11-12-27 0-42C12-27 12-11 0 0Z" fill="#f6b4c8" stroke="#c94d72"/><path transform="rotate(30)" d="M0 0V-20" stroke="#5f7d3a"/><circle transform="rotate(30)" cy="-21" r="2.6" fill="#b9771f"/><path transform="rotate(150)" d="M0 0V-20" stroke="#5f7d3a"/><circle transform="rotate(150)" cy="-21" r="2.6" fill="#b9771f"/><path transform="rotate(270)" d="M0 0V-20" stroke="#5f7d3a"/><circle transform="rotate(270)" cy="-21" r="2.6" fill="#b9771f"/><circle r="4" fill="#c9d77a"/></g><g transform="translate(80 46) rotate(0) scale(1.1)"><path transform="rotate(0)" d="M0 0C-12-11-12-27 0-42C12-27 12-11 0 0Z" fill="#ee8fab" stroke="#c94d72"/><path transform="rotate(60)" d="M0 0C-12-11-12-27 0-42C12-27 12-11 0 0Z" fill="#f6b4c8" stroke="#c94d72"/><path transform="rotate(120)" d="M0 0C-12-11-12-27 0-42C12-27 12-11 0 0Z" fill="#ee8fab" stroke="#c94d72"/><path transform="rotate(180)" d="M0 0C-12-11-12-27 0-42C12-27 12-11 0 0Z" fill="#f6b4c8" stroke="#c94d72"/><path transform="rotate(240)" d="M0 0C-12-11-12-27 0-42C12-27 12-11 0 0Z" fill="#ee8fab" stroke="#c94d72"/><path transform="rotate(300)" d="M0 0C-12-11-12-27 0-42C12-27 12-11 0 0Z" fill="#f6b4c8" stroke="#c94d72"/><path transform="rotate(30)" d="M0 0V-20" stroke="#5f7d3a"/><circle transform="rotate(30)" cy="-21" r="2.6" fill="#b9771f"/><path transform="rotate(150)" d="M0 0V-20" stroke="#5f7d3a"/><circle transform="rotate(150)" cy="-21" r="2.6" fill="#b9771f"/><path transform="rotate(270)" d="M0 0V-20" stroke="#5f7d3a"/><circle transform="rotate(270)" cy="-21" r="2.6" fill="#b9771f"/><circle r="4" fill="#c9d77a"/></g><path d="M30 88L80 112L130 88L96 160H64Z" fill="#f7e3d0" stroke="#c9a043" stroke-width="2"/><path d="M64 160H96L106 186H54Z" fill="#f3cfd0" stroke="#c9a043" stroke-width="2"/><path d="M80 160C52 140 48 172 80 164C112 172 108 140 80 160ZM80 162L68 186M80 162L92 186" fill="#ee97a6" stroke="#b8405c" stroke-width="3"/></svg></button><button type="button" id="fabSong" aria-label="Play the song" aria-pressed="false">♫</button></div>
     <div id="pop" aria-hidden="true"></div><p id="note" role="status"></p><audio id="song" src="images/song.mp3" loop preload="auto"></audio>
+    <div id="surprise" role="dialog" aria-modal="true" aria-label="A surprise" hidden><button type="button" id="box" aria-label="Open the surprise">🎁</button></div>
+    <section id="timeline" hidden><h2>Our timeline</h2><ol id="dates"></ol><a id="again" href="https://wa.me/201156424129" target="_blank" rel="noopener">Wanna try again?<small>Tap here 💬</small></a><button type="button" id="tlBack">Back</button></section>
     <script>
       /* ========== EDIT HERE ========== */
 
@@ -844,7 +917,7 @@
         return { el, text, fill: bar.firstChild };
       });
       let now = 0, spent = 0, last = null, visible = false, sound = false;
-      let paused = matchMedia("(prefers-reduced-motion: reduce)").matches;
+      let paused = true; // waits behind the closed stable door
       const playSlide = () => {
         slides.forEach(({ el }, i) => {
           if (el.tagName !== "VIDEO") return;
@@ -881,7 +954,14 @@
       };
       $("back").onclick = () => jump(now - 1);
       $("fwd").onclick = () => jump(now + 1);
+      const openStable = () => {
+        $("stable").classList.add("open");
+        paused = false;
+        jump(0);
+      };
+      $("stable").onclick = openStable;
       $("pause").onclick = () => {
+        if (!$("stable").classList.contains("open")) return openStable();
         paused = !paused;
         playSlide();
       };
@@ -995,6 +1075,54 @@
         window.scrollTo(0, 0);
         jump(0);
       };
+      // surprise box and timeline
+      // EDIT: [date, what happened], in order
+      // one card per dated file, oldest first; the last one is still a mystery
+      const DATES = [["15/3/2023", "15-3-2023.jpg"], ["5/9/2023", "5-9-2023.jpg"], ["12/9/2023", "12-9-2023.jpg"], ["13/10/2023", "13-10-2023.jpg"], ["7/12/2023", "7-12-2023.jpg"], ["28/1/2024", "28-1-2024.jpg"], ["16/2/2024", "16-2-2024.jpg"], ["4/4/2026", "cj.jpg"], ["", "nana.jpg"], ["4/12/2026", "4-6-2026.jpg"], ["25/12/2026", "25-12-2026.mp4"], ["?", null]];
+      // text under a card, by its number
+      const DATE_CAPTIONS = {"1": "First Message\n(مجنونة شقط يولاد)", "2": "احلي ايرور مشاعر جالي في حياتي", "3": "لما تمشية ديت", "4": "لمعة عيونك يومها عمري ما انساها 😭❤", "5": "First Official Date ☝", "8": "حد يفركش في يوم مميز يبنتللل", "9": "يتم بريك", "10": "يتم انتظار اللوكا", "11": "السيلفي مش معايا بس انا مخرج العظمة دي ☝"};
+      DATES.forEach(([date, file]) => {
+        const li = document.createElement("li"), b = document.createElement("b");
+        let shot;
+        if (!file) {
+          shot = document.createElement("div");
+          shot.className = "mystery";
+          shot.textContent = "?";
+        } else if (file.endsWith(".mp4")) {
+          shot = document.createElement("video");
+          Object.assign(shot, { src: "dates/" + file + "#t=0.1", controls: true, playsInline: true, preload: "metadata" });
+          shot.onplay = () => $("song").pause();
+        } else {
+          shot = new Image();
+          shot.src = "dates/" + file;
+          shot.alt = date ? "Photo from " + date : "Photo";
+        }
+        b.textContent = date;
+        li.append(shot);
+        if (date) li.append(b);
+        const text = DATE_CAPTIONS[$("dates").children.length + 1];
+        if (text) {
+          const cap = document.createElement("span");
+          cap.className = "cap";
+          cap.dir = "auto";
+          cap.textContent = text;
+          li.append(cap);
+        }
+        $("dates").append(li);
+      });
+      $("giftVoice").addEventListener("ended", () => {
+        $("surprise").hidden = false;
+        $("box").focus();
+      });
+      const openPage = (timeline) => {
+        if (!timeline) $("timeline").querySelectorAll("video").forEach((v) => v.pause());
+        $("surprise").hidden = true;
+        document.querySelector("main").hidden = timeline;
+        $("timeline").hidden = !timeline;
+        window.scrollTo(0, 0);
+      };
+      $("box").onclick = () => openPage(true);
+      $("tlBack").onclick = () => openPage(false);
     </script>
   </body>
 </html>
