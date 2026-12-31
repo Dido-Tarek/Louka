@@ -6,17 +6,11 @@
       name="viewport"
       content="width=device-width, initial-scale=1, viewport-fit=cover"
     />
-    <title></title>
-    <meta property="og:title" content="𓋹 𓂀 ♥️" />
-    <meta
-      property="og:description"
-      content="A little place I made just for you. A look back at your 2026 🐎"
-    />
+    <title>𓋹 𓂀 ♥️</title>
+    <meta property="og:title" content="𓋹 𓂀 ♥️">
+    <meta property="og:description" content="Louka, a little world was made just for you 🍓🐎 Open it gently, with your sound on ♥️">
+    <meta name="description" content="Louka, a little world was made just for you 🍓🐎 Open it gently, with your sound on ♥️">
     <meta property="og:type" content="website" />
-    <meta
-      name="description"
-      content="A little place I made just for you. A look back at your 2026 🐎"
-    />
     <meta
       name="claude:search"
       content="An equestrian-themed, one-page love letter for phones, with photos, videos, a 2026 recap."
@@ -565,6 +559,7 @@
       .wave i { flex: 1; border-radius: 4px; background: #fff; }
       .wave i.done { background: #5f7d3a; }
       .vtime { font-weight: 700; color: #7a2b40; }
+      .giftcard .vtime { display: none; }
           .voice { gap: 8px; }
       .voice b { font-size: 2.4rem; line-height: 1; }
       .wave { height: 56px; }
@@ -729,7 +724,7 @@
       <h2>Open your gift</h2>
       <button type="button" id="gift" aria-expanded="false" aria-label="Open your gift"><svg viewBox="0 0 220 200" aria-hidden="true"><rect x="30" y="88" width="160" height="104" rx="8" fill="#ee97a6" stroke="#c9a043" stroke-width="3"/><rect x="96" y="88" width="28" height="104" fill="#5f7d3a" stroke="#c9a043" stroke-width="2"/><g class="lid"><rect x="20" y="62" width="180" height="32" rx="7" fill="#b8405c" stroke="#c9a043" stroke-width="3"/><rect x="96" y="62" width="28" height="32" fill="#5f7d3a" stroke="#c9a043" stroke-width="2"/><path d="M110 62C70 8 40 56 110 62C180 56 150 8 110 62Z" fill="#5f7d3a" stroke="#c9a043" stroke-width="3"/><circle cx="110" cy="60" r="10" fill="#c9a043"/></g></svg><span>Happy New Year 🎁</span></button>
       <div id="giftOpen" hidden>
-        <div class="giftcard"><p>Happy New Year 2027</p><div class="voice"><button type="button" class="vplay" aria-label="Play the voice">▶</button><div class="wave" aria-hidden="true"><i style="height:30%"></i><i style="height:55%"></i><i style="height:80%"></i><i style="height:45%"></i><i style="height:95%"></i><i style="height:60%"></i><i style="height:35%"></i><i style="height:70%"></i><i style="height:90%"></i><i style="height:50%"></i><i style="height:75%"></i><i style="height:40%"></i><i style="height:85%"></i><i style="height:65%"></i><i style="height:30%"></i><i style="height:55%"></i><i style="height:30%"></i><i style="height:55%"></i><i style="height:80%"></i><i style="height:45%"></i><i style="height:95%"></i><i style="height:60%"></i><i style="height:35%"></i><i style="height:70%"></i><i style="height:90%"></i><i style="height:50%"></i><i style="height:75%"></i><i style="height:40%"></i><i style="height:85%"></i><i style="height:65%"></i><i style="height:30%"></i><i style="height:55%"></i></div><span class="vtime">0:00</span><audio id="giftVoice" src="things/voice.mp3" preload="metadata"></audio></div></div>
+        <div class="giftcard"><p>Happy New Year 2027</p><div class="voice"><button type="button" class="vplay" aria-label="Play the voice">▶</button><div class="wave" aria-hidden="true"><i style="height:30%"></i><i style="height:55%"></i><i style="height:80%"></i><i style="height:45%"></i><i style="height:95%"></i><i style="height:60%"></i><i style="height:35%"></i><i style="height:70%"></i><i style="height:90%"></i><i style="height:50%"></i><i style="height:75%"></i><i style="height:40%"></i><i style="height:85%"></i><i style="height:65%"></i><i style="height:30%"></i><i style="height:55%"></i><i style="height:30%"></i><i style="height:55%"></i><i style="height:80%"></i><i style="height:45%"></i><i style="height:95%"></i><i style="height:60%"></i><i style="height:35%"></i><i style="height:70%"></i><i style="height:90%"></i><i style="height:50%"></i><i style="height:75%"></i><i style="height:40%"></i><i style="height:85%"></i><i style="height:65%"></i><i style="height:30%"></i><i style="height:55%"></i></div><span class="vtime">0:00</span><audio id="giftVoice" src="things/gift.mp3" preload="metadata"></audio></div></div>
         <p class="sign">YOUR FAVOURITE STRAWBERRY MATCHA</p>
       </div>
       <!-- earlier letter, not shown:
@@ -1078,7 +1073,7 @@
       // surprise box and timeline
       // EDIT: [date, what happened], in order
       // one card per dated file, oldest first; the last one is still a mystery
-      const DATES = [["15/3/2023", "15-3-2023.jpg"], ["5/9/2023", "5-9-2023.jpg"], ["12/9/2023", "12-9-2023.jpg"], ["13/10/2023", "13-10-2023.jpg"], ["7/12/2023", "7-12-2023.jpg"], ["28/1/2024", "28-1-2024.jpg"], ["16/2/2024", "16-2-2024.jpg"], ["4/4/2026", "cj.jpg"], ["", "nana.jpg"], ["4/12/2026", "4-6-2026.jpg"], ["25/12/2026", "25-12-2026.mp4"], ["?", null]];
+      const DATES = [["15/3/2023", "15-3-2023.jpg"], ["5/9/2023", "5-9-2023.jpg"], ["12/9/2023", "12-9-2023.jpg"], ["13/10/2023", "13-10-2023.jpg"], ["7/12/2023", "7-12-2023.jpg"], ["28/1/2024", "28-1-2024.jpg"], ["16/2/2024", "16-2-2024.jpg"], ["4/4/2024", "cj.jpg"], ["", "nana.jpg"], ["4/12/2026", "4-6-2026.jpg"], ["25/12/2026", "25-12-2026.mp4"], ["?", null]];
       // text under a card, by its number
       const DATE_CAPTIONS = {"1": "First Message\n(مجنونة شقط يولاد)", "2": "احلي ايرور مشاعر جالي في حياتي", "3": "لما تمشية ديت", "4": "لمعة عيونك يومها عمري ما انساها 😭❤", "5": "First Official Date ☝", "8": "حد يفركش في يوم مميز يبنتللل", "9": "يتم بريك", "10": "يتم انتظار اللوكا", "11": "السيلفي مش معايا بس انا مخرج العظمة دي ☝"};
       DATES.forEach(([date, file]) => {
